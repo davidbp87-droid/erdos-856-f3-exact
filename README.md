@@ -59,3 +59,6 @@ David Balsa <davidbp87@gmail.com>. This work was produced with AI assistance
 (Muse Spark 1.3, including adversarial self-review); David authorized the work
 and its publication but did not personally check the mathematics. It is not
 human peer review.
+
+
+Correction (2026-12-24, review tyqylm): Zenodo record 25561430 (earlier the same day) reports the k=3 optimal sets up to N=104; our exact table for N<=88 sits inside that range and should be compared with and cited against it.
